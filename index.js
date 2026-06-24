@@ -1,0 +1,3 @@
+name = "stock-price-proxy"
+   main = "src/index.js"
+   compatibility_date = "2025-06-01"
